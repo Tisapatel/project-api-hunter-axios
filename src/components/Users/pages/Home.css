@@ -1,0 +1,201 @@
+.netflix-home {
+  background: #0f0f0f;
+  color: #fff;
+  min-height: 100vh;
+  padding-bottom: 60px;
+}
+
+/* HERO */
+.hero-section {
+  position: relative;
+  margin-bottom: 40px;
+}
+
+.hero-image {
+  width: 100%;
+  height: 80vh;
+  object-fit: cover;
+}
+
+.hero-overlay {
+  position: absolute;
+  bottom: 20%;
+  left: 5%;
+}
+
+.hero-overlay h1 {
+  font-size: 3rem;
+  font-weight: bold;
+  margin-bottom: 15px;
+  text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.8);
+}
+
+.hero-overlay p {
+  font-size: 1.3rem;
+  margin-bottom: 20px;
+  text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.8);
+}
+
+.hero-btn {
+  background: #e50914;
+  border: none;
+  padding: 12px 24px;
+  color: #fff;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.hero-btn:hover {
+  background: #f40612;
+}
+
+/* CONTENT SECTION */
+.content-section {
+  padding: 0 5%;
+  margin-top: 40px;
+}
+
+.row-header {
+  margin-bottom: 20px;
+}
+
+.row-header h2 {
+  font-size: 1.8rem;
+  font-weight: 600;
+  margin-bottom: 0;
+}
+
+/* SLIDER CONTROLS */
+.slider-controls button {
+  background: #1f1f1f;
+  border: none;
+  color: white;
+  padding: 8px 12px;
+  border-radius: 50%;
+  margin-left: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.slider-controls button:hover {
+  background: #333;
+}
+
+/* CARD */
+.book-card-netflix,
+.book-card-grid {
+  width: 230px;
+  background: #1c1c1c;
+  border-radius: 8px;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+  user-select: none;
+}
+
+.book-card-netflix:hover,
+.book-card-grid:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.6);
+}
+
+.book-thumbnail {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  pointer-events: none;
+}
+
+.book-overlay {
+  padding: 15px;
+  background: #1c1c1c;
+}
+
+.book-overlay h6 {
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 8px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  user-select: none;
+}
+
+.book-overlay p {
+  font-size: 0.85rem;
+  color: #aaa;
+  margin-bottom: 12px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  user-select: none;
+}
+
+/* ROW */
+.book-row {
+  display: flex;
+  gap: 16px;
+  overflow-x: auto;
+  padding: 10px 0;
+  margin-bottom: 50px;
+  scrollbar-width: none;
+}
+
+.book-row::-webkit-scrollbar {
+  display: none;
+}
+
+/* ALL BOOKS SECTION */
+.mt-5 {
+  margin-top: 60px !important;
+  margin-bottom: 25px;
+  font-size: 1.8rem;
+  font-weight: 600;
+}
+
+/* GRID */
+.books-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 24px;
+  padding: 10px 0;
+  margin-bottom: 40px;
+}
+
+/* BUTTON */
+.borrow-btn {
+  background: #e50914;
+  border: none;
+  color: white;
+  padding: 8px 12px;
+  width: 100%;
+  border-radius: 4px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.borrow-btn:hover:not(:disabled) {
+  background: #f40612;
+}
+
+.borrow-btn:disabled {
+  background: #555;
+  cursor: not-allowed;
+}
+
+/* CAROUSEL */
+.carousel-item {
+  display: none;
+}
+
+.carousel-item.active {
+  display: block;
+}
+
+.carousel-inner {
+  position: relative;
+}

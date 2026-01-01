@@ -1,0 +1,97 @@
+{
+  "users": [
+    {
+      "id": "73b0",
+      "name": "Tisa Rahulkumar Patel",
+      "email": "trpatel.sd21@gmail.com",
+      "password": "12345"
+    }
+  ],
+  "books": [
+    {
+      "id": "eed7",
+      "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcSn98I5zXbtXxvsXc8c4nt-egrX7aWjuzqsV_bd9HzcUL6UwoDJBOEgrTwbwB15b-JrTJc4KWmXixBg-rMFGIvKKF0X0nZKyL4E3wFyNpOT9CSOelb95dLigYc",
+      "title": "Corrupti obcaecati ",
+      "author": "Cumque fugiat eos si",
+      "year": 1978,
+      "language": "Quas nulla alias del",
+      "quantity": 0,
+      "category": "Science"
+    },
+    {
+      "id": "97e3",
+      "image": "https://manybooks.net/sites/default/files/styles/220h330sc_new/public/webform/ebook_feature_application/13593/91cutzlk4al._sl1500_.jpg?itok=60dLdz_3",
+      "title": "dream wolker",
+      "author": "dima zalet",
+      "year": 2011,
+      "language": "Maxime in officiis c",
+      "quantity": 15,
+      "category": "Comics"
+    },
+    {
+      "id": "b3e0",
+      "image": "https://manybooks.net/sites/default/files/styles/220h330sc_new/public/webform/ebook_feature_application/13663/the-artist-instance-ebook-small.jpg?itok=hyVfmiE3",
+      "title": " The Artist Instance",
+      "author": "Faruk Brbovic",
+      "year": 2017,
+      "language": "Sed cum excepteur al",
+      "quantity": 2,
+      "category": "Novel"
+    },
+    {
+      "id": "4554",
+      "title": "The Human Again in AI",
+      "author": "Fuga Sunt culpa se",
+      "image": "https://manybooks.net/sites/default/files/styles/220h330sc_new/public/webform/ebook_feature_application/13758/ebook-cover-nov-10.jpg?itok=KM8OKTuf",
+      "category": "Comics",
+      "year": 2006,
+      "language": "Similique culpa ull",
+      "quantity": 11
+    },
+    {
+      "id": "5a60",
+      "title": "The Outdoor Girl",
+      "author": "Beatae voluptas id a",
+      "image": "https://manybooks.net/sites/default/files/styles/220x330sc/public/migrated-covers/cover-60211.jpg?itok=umoT4ByL",
+      "category": "Self Help",
+      "year": 1987,
+      "language": "Reprehenderit saepe",
+      "quantity": 19
+    }
+  ],
+  "borrow": [
+    {
+      "id": "eed7",
+      "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcSn98I5zXbtXxvsXc8c4nt-egrX7aWjuzqsV_bd9HzcUL6UwoDJBOEgrTwbwB15b-JrTJc4KWmXixBg-rMFGIvKKF0X0nZKyL4E3wFyNpOT9CSOelb95dLigYc",
+      "title": "Corrupti obcaecati ",
+      "author": "Cumque fugiat eos si",
+      "year": 1978,
+      "language": "Quas nulla alias del",
+      "quantity": 2,
+      "category": "Science",
+      "qty": 2
+    },
+    {
+      "id": "97e3",
+      "image": "https://manybooks.net/sites/default/files/styles/220h330sc_new/public/webform/ebook_feature_application/13593/91cutzlk4al._sl1500_.jpg?itok=60dLdz_3",
+      "title": "dream wolker",
+      "author": "dima zalet",
+      "year": 2011,
+      "language": "Maxime in officiis c",
+      "quantity": 17,
+      "category": "Comics",
+      "qty": 2
+    },
+    {
+      "id": "b3e0",
+      "image": "https://manybooks.net/sites/default/files/styles/220h330sc_new/public/webform/ebook_feature_application/13663/the-artist-instance-ebook-small.jpg?itok=hyVfmiE3",
+      "title": " The Artist Instance",
+      "author": "Faruk Brbovic",
+      "year": 2017,
+      "language": "Sed cum excepteur al",
+      "quantity": 3,
+      "category": "Novel",
+      "qty": 1
+    }
+  ]
+}
