@@ -1,6 +1,6 @@
 # Digital Library Management System 📚
 
-A modern **Netflix-inspired** digital library application built with **React + Vite**, featuring a beautiful dark-themed interface for browsing and borrowing books. The project uses **JSON Server** as a mock REST API backend with **Axios** for seamless HTTP communication.
+A modern digital library application built with **React + Vite**, featuring a beautiful dark-themed interface for browsing and borrowing books. The project uses **JSON Server** as a mock REST API backend with **Axios** for seamless HTTP communication.
 
 ---
 
